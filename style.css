@@ -1,0 +1,249 @@
+/* Basic reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+                 Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    color: #222;
+    background-color: #ffffff;
+}
+
+/* VUB Colors */
+/*
+:root {
+    --vub-blue:    #003399;
+    --vub-orange:  #FF6600;
+    --vub-light:   #E8EBF1;
+    --vub-gray:    #979797;
+    --text-dark:   #000000;
+    --text-muted:  #555555;
+}
+
+header {
+    background-color: var(--vub-light);
+    border-bottom: 3px solid var(--vub-blue);
+}
+
+header h1 {
+    color: var(--vub-blue);
+}
+
+.subtitle {
+    color: var(--vub-gray);
+}
+
+nav a {
+    color: var(--vub-orange);
+    font-weight: 500;
+}
+
+nav a:hover {
+    color: var(--vub-blue);
+}nav a {
+    color: var(--vub-orange);
+    font-weight: 500;
+}
+
+nav a:hover {
+    color: var(--vub-blue);
+}
+
+section h2 {
+    border-bottom: 2px solid var(--vub-blue);
+    color: var(--vub-blue);
+}
+
+.paper:hover {
+    border-left-color: var(--vub-orange);
+}
+
+a {
+    color: var(--vub-blue);
+}.paper:hover {
+    border-left-color: var(--vub-orange);
+}
+
+a {
+    color: var(--vub-blue);
+}
+
+body {
+    background-color: #fff;
+    color: var(--text-dark);
+}
+
+footer {
+    background-color: var(--vub-light);
+    color: var(--text-muted);
+}
+*/
+
+/* Layout */
+header {
+    border-bottom: 1px solid #ddd;
+    padding: 2rem 1rem;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 2.2rem;
+}
+
+.subtitle {
+    color: #555;
+    margin-top: 0.5rem;
+}
+
+nav {
+    margin-top: 1rem;
+}
+
+a {
+    margin: 0 0.7rem;
+    text-decoration: none;
+    color: #0066cc;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+main {
+    max-width: 800px;
+    margin: 2.5rem auto;
+    padding: 0 1rem;
+}
+
+section {
+    margin-bottom: 2.5rem;
+}
+
+section h2 {
+    font-size: 1.5rem;
+    margin-bottom: 0.8rem;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 0.3rem;
+}
+
+/* Papers */
+.paper {
+    margin-bottom: 1rem;
+}
+
+.paper .title {
+    font-weight: bold;
+}
+
+.paper .authors,
+.paper .venue {
+    color: #555;
+}
+
+.paper .authors::after {
+    content: ",";
+}
+
+/* .paper .authors,
+.paper .title,
+.paper .venue {
+    display: block;
+} */
+
+/* Talks */
+.talk {
+    margin-bottom: 1rem;
+}
+
+.talk .title {
+    font-weight: bold;
+}
+
+.talk .type,
+.talk .venue,
+.talk .date {
+    color: #555;
+}
+
+.talk .type::after,
+.talk .date::after {
+    content: ",";
+}
+
+/* .talk .title,
+.talk .date,
+.talk .venue,
+.talk .type {
+    display: block;
+} */
+
+
+.yearblock {
+    margin-bottom: 2rem;
+}
+
+.yearblock h3 {
+    font-size: 1.2rem;
+    color: var(--vub-blue); /* or your accent color */
+    margin-bottom: 0.8rem;
+    margin-left: 0;
+}
+
+.yearblock .paper {
+    margin-left: 1.5rem;
+}
+
+/* Lists */
+ul {
+    padding-left: 1.2rem;
+}
+
+li {
+    margin-bottom: 0.5rem;
+}
+
+/* Footer */
+footer {
+    border-top: 1px solid #ddd;
+    text-align: center;
+    padding: 1.5rem;
+    font-size: 0.9rem;
+    color: #666;
+}
+
+/* Responsive tweaks */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 1.8rem;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 0.3rem;
+    }
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.2rem;
+    margin-bottom: 1rem;
+}
+
+.profile-pic {
+    width: 110px;
+    height: 110px;
+    object-fit: cover;
+    border-radius: 50%;
+    object-position: center 10%;
+    border: 1px solid #ddd;
+}
+
+section p + p {
+    margin-top: 1.5rem;
+}
