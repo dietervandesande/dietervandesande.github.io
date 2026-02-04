@@ -4,51 +4,8 @@
 
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dieter Vandesande</title>
-    <link rel="stylesheet" href="style.css">
-</head>
 
 <body>
-    <header>
-    <div class="header-content">
-        <img src="contents/img/profielfoto.jpg" alt="Profile Picture" class="profile-pic">
-        <div>
-            <h1>Dieter Vandesande</h1>
-            <p class="subtitle">PhD Student · Vrije Universiteit Brussel, KU Leuven</p>
-            <p class="subtitle">Email: <a href="mailto:dieter.vandesande@vub.be">dieter.vandesande@vub.be</a></p>
-        </div>
-    </div>
-
-    <nav>
-        <a href="#about">About Me</a>
-        <a href="#papers">Publications</a>
-        <a href="#talks">Recorded Presentations</a>
-    </nav>
-    </header>
-
-    <main>
-        <div id="aboutme"></div>
-        <div id="papers"></div>
-        <div id="talks"></div>
-
-        <script>
-            async function include(id, file) {
-                const res = await fetch(file);
-                document.getElementById(id).innerHTML = await res.text();
-            }
-
-            include("aboutme", "contents/aboutme.html");
-            include("papers", "contents/papers.html");
-            include("talks", "contents/recordedtalks.html");
-        </script>
-    </main>
-
-    <footer>
-        <p>© Dieter Vandesande</p>
-    </footer>
 </body>
 </html>
 
